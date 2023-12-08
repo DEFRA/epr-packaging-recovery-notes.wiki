@@ -2,9 +2,11 @@
 * Run the following SQL to add the user:
 
 `USE master;`
+
 `CREATE LOGIN w@ste_user WITH PASSWORD = 'PRN1909!DefraProject';`
  
 `USE Waste;`
+
 `CREATE USER w@ste_user FOR LOGIN w@ste_user;`
 
 `-- Grant SELECT (read) permission`
