@@ -1,6 +1,6 @@
 * Ensure database is in Windows and SQL Server Authentication mode
 * Run the following SQL to add the user:
-`USE master;
+`USE master;`
 CREATE LOGIN w@ste_user WITH PASSWORD = 'PRN1909!DefraProject';
  
 USE Waste;
